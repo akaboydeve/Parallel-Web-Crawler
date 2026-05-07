@@ -1,0 +1,12 @@
+{
+  "startPages": ["https://example.com"],
+  "ignoredUrls": [],
+  "ignoredWords": ["^.{1,2}$"],
+  "parallelism": 4,
+  "implementationOverride": "",
+  "maxDepth": 2,
+  "timeoutSeconds": 5,
+  "popularWordCount": 5,
+  "profileOutputPath": "",
+  "resultPath": ""
+}
